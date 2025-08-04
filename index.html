@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dossiê: Urgência na Foz do Rio Reis Magos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        section {
+            scroll-snap-align: start;
+            position: relative;
+        }
+
+        .main-container {
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            height: 100vh;
+        }
+
+        .bg-overlay::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        .content-overlay {
+            position: relative;
+            z-index: 2;
+        }
+
+        @media print {
+
+            body,
+            .main-container {
+                overflow-y: visible;
+                height: auto;
+            }
+
+            section {
+                min-height: auto;
+                page-break-after: always;
+                scroll-snap-align: none;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <div class="main-container">
+        <!-- Header Section -->
+        <section id="header"
+            class="min-h-screen flex flex-col justify-center items-center p-8 bg-cover bg-center bg-no-repeat bg-overlay"
+            style="background-image: url('src/images/fundoAfunilamento.jpg');">
+            <div class="text-center content-overlay text-white">
+                <h1 class="text-4xl md:text-6xl font-bold uppercase tracking-wider">SOS Foz do Reis Magos</h1>
+                <p class="text-xl md:text-2xl mt-4">Dossiê sobre a Situação Emergencial na Foz do Rio</p>
+            </div>
+        </section>
+
+        <!-- Introdução -->
+        <section id="introducao" class="min-h-screen flex justify-center items-center bg-gray-100 p-8">
+            <div class="max-w-4xl w-full bg-white p-10 rounded-lg shadow-2xl">
+                <h2 class="text-3xl font-bold mb-6 text-gray-800 border-l-4 border-red-600 pl-4">1. Introdução</h2>
+                <p class="text-xl text-justify leading-relaxed">
+                    Excelentíssimo Senhor Presidente, Senhoras e Senhores Deputados, este documento expõe um tema de
+                    extrema urgência para a segurança, mobilidade e preservação ambiental da região de Nova Almeida e
+                    Praia Grande, com foco especial na comunidade de Praia Grande (Fundão/ES).
+                </p>
+            </div>
+        </section>
+
+        <!-- Contextualização do Problema -->
+        <section id="contexto" class="min-h-screen flex justify-center items-center bg-white p-8">
+            <div class="max-w-6xl w-full grid md:grid-cols-5 gap-8 items-center">
+                <div class="md:col-span-2">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800 border-l-4 border-red-600 pl-4">2. A Origem do
+                        Problema</h2>
+                    <p class="mb-4 text-lg text-justify">
+                        O problema iniciou com o aterro na margem de Nova Almeida para a construção da nova ponte nos anos 80. A obra, visando
+                        encurtar a ponte, não previu proteção adequada no lado de Praia Grande.
+                    </p>
+                    <p class="font-semibold bg-yellow-100 p-4 rounded-lg text-lg text-justify">
+                        A ausência de contenção (enrocamento) no lado de Praia Grande expôs a margem à força do mar e do rio, iniciando um
+                        processo erosivo severo.
+                    </p>
+                </div>
+                <div class="md:col-span-3">
+                    <figure>
+                        <img id="Imagem-antiga" src="src/images/ImagemPre.jpg" alt="Registro aéreo histórico da região "  data-state="pre"
+                            class="rounded-lg shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-500">
+                        <figcaption class="text-center text-sm mt-2 text-gray-600">Registro aéreo histórico da região,
+                            mostrando a configuração original,clique para ver uma mais recente.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consequências da Omissão -->
+        <section id="consequencias"
+            class="min-h-screen flex justify-center items-center bg-gray-100 p-8 bg-cover bg-center bg-no-repeat bg-overlay"
+            style="background-image: url('src/images/fundoPier.jpg');">
+            <div class="max-w-4xl w-full grid md:grid-cols-1 gap-8 items-center content-overlay text-white text-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">3. Consequências Visíveis</h2>
+                    <p class="mb-4 text-xl text-justify bg-black bg-opacity-50 p-6 rounded-lg">As consequências são
+                        severas: erosão intensa, destruição de residências e muros, e a perda de 70.000 m² em uma única
+                        propriedade. Famílias vivem sob risco iminente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agravamento da Crise em 2023 -->
+        <section id="crise-2023"
+             class="min-h-screen flex justify-center items-center p-8 bg-cover bg-center bg-no-repeat bg-overlay"
+             style="background-image: url('src/images/fundoErosao.jpg');">
+        <div class="max-w-6xl w-full grid md:grid-cols-2 gap-8 items-center content-overlay">
+        <!-- Coluna 1: Texto -->
+        <div class="text-white">
+            <h2 class="text-4xl font-bold mb-6 border-l-4 border-white pl-4">4. Crise Aguda em 2023</h2>
+             <p class="mb-4 text-xl text-justify">Em 2023, a situação tornou-se crítica:</p>
+                <ul class="list-disc list-inside space-y-2 text-lg bg-red-900 bg-opacity-70 p-6 rounded-lg">
+                    <li>Destruição de trecho da Avenida Atlântica.</li>
+                    <li>Rompimento de redes de esgoto e água.</li>
+                    <li>Prejuízos à mobilidade e acesso dos moradores.</li>
+             </ul>
+        </div>
+
+        <!-- Coluna 2: Imagem -->
+        <div>
+            <figure>
+                <img id="Imagem-erosao" src="src/images/erosao.jpg" alt="Registro aéreo histórico da região"
+                    class="rounded-lg shadow-2xl w-full h-auto transform hover:scale-105 transition-transform duration-500">
+                <figcaption class="text-center text-sm mt-2 text-gray-300">Registro da erosão na margem</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
+        <!-- Infraestrutura Existente em Situação Crítica -->
+        <section id="infraestrutura-risco" class="min-h-screen flex justify-center items-center bg-white p-8">
+            <div class="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+                <figure>
+                    <img src="src/images/PonteNovaQuebrada.jpg"
+                        alt="Vista aérea recente da foz do Rio Reis Magos" class="rounded-lg shadow-2xl w-full h-auto">
+                    <figcaption class="text-center text-sm mt-2 text-gray-600">Vista do parepeito da ponte nova deteriorada.
+                    </figcaption>
+                </figure>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800 border-l-4 border-red-600 pl-4">5. Infraestrutura
+                        em Risco</h2>
+                    <p class="text-xl text-justify leading-relaxed">
+                        Adicionalmente, as pontes de madeira e de concreto sobre o rio encontram-se em estado precário,
+                        necessitando de reparos urgentes. A deterioração coloca em risco serviços essenciais e a
+                        segurança de todos que transitam pela região.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solução Proposta -->
+        <section id="solucao"
+            class="min-h-screen flex justify-center items-center p-8 bg-cover bg-center bg-no-repeat bg-overlay"
+            style="background-image: url('http://googleusercontent.com/file_content/6');">
+            <div class="max-w-4xl w-full content-overlay text-white text-center">
+                <h2 class="text-4xl font-bold mb-6">6. Solução Proposta</h2>
+                <p class="text-2xl text-justify bg-green-900 bg-opacity-70 p-8 rounded-lg leading-relaxed">
+                    A medida <strong>urgente e necessária</strong> é a construção de um píer de proteção no lado da
+                    Praia Grande, com a devida contenção para estabilizar a margem e garantir a segurança das estruturas
+                    urbanas. É fundamental acelerar o projeto "Orla na Praia Grande".
+                </p>
+            </div>
+        </section>
+
+        <!-- Pedido -->
+        <section id="pedido" class="min-h-screen flex flex-col justify-center items-center bg-gray-800 text-white p-8">
+            <div class="max-w-4xl w-full text-center">
+                <h2 class="text-4xl font-bold mb-6 uppercase">Nosso Pedido</h2>
+                <p class="mb-8 text-xl">Diante da gravidade exposta, solicitamos a esta Casa:</p>
+                <ol class="text-lg text-left space-y-4">
+                    <li class="bg-gray-700 p-4 rounded-lg shadow-lg transform hover:bg-gray-600 transition-colors">
+                        <strong>1. Apoio</strong> a um projeto emergencial de contenção e construção do píer.</li>
+                    <li class="bg-gray-700 p-4 rounded-lg shadow-lg transform hover:bg-gray-600 transition-colors">
+                        <strong>2. Viabilização</strong> da reparação imediata das pontes junto aos órgãos competentes.
+                    </li>
+                    <li class="bg-gray-700 p-4 rounded-lg shadow-lg transform hover:bg-gray-600 transition-colors">
+                        <strong>3. Adoção</strong> de medidas para garantir a segurança das famílias atingidas e
+                        prevenir novos desastres.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer
+            class="min-h-screen flex flex-col justify-center items-center bg-gray-900 text-white p-8 text-center no-print">
+            <p class="text-3xl font-bold">Agradecemos a atenção.</p>
+            <p class="text-xl mt-4">Colocamo-nos à disposição para quaisquer esclarecimentos.</p>
+        </footer>
+    </div>
+    <script type="text/javascript" src="src/index.js"></script>
+</body>
+
+</html>
